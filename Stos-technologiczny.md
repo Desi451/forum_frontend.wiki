@@ -1,5 +1,3 @@
-# Stos technologiczny
-
 ## Frameworki i biblioteki
 - **Angular**: ^17.3.0 (Core, Animations, Common, Compiler, Forms, Router, SSR, Material, CDK, itd.)
 - **RxJS**: ~7.8.0 (Biblioteka programowania reaktywnego dla JavaScript)
