@@ -23,7 +23,7 @@ Widok umożliwia użytkownikowi edycję danych profilu, takich jak pseudonim, em
 - **Subskrybowane wątki**: Zakładka z listą wątków, które użytkownik subskrybuje. Użytkownik może przejść do danego wątku lub może go odsubskrybować.  
 - **Moje wątki**: Zakładka z wątkami utworzonymi przez użytkownika. Użytkownik posiada możliwość przejścia d swojego wątku, jego edycji bądź usunięcie.
 
-![Zrzut ekranu 2025-01-21 082653](https://github.com/user-attachments/assets/f25fe886-563a-42f5-b062-5db1448a8c
+![Zrzut ekranu 2025-01-21 082653](https://github.com/user-attachments/assets/2c822c76-16d1-4eed-8456-0fc8449e59b3)
 ![Zrzut ekranu 2025-01-21 090836](https://github.com/user-attachments/assets/79c3b706-6e41-487d-af29-63112284e91e)
 56)
 
