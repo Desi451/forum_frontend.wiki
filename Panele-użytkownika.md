@@ -1,0 +1,46 @@
+# Widok Edycji Profilu
+
+## Funkcjonalność
+
+Widok umożliwia użytkownikowi edycję danych profilu, takich jak pseudonim, email, hasło, oraz zdjęcie profilowe. Dodatkowo użytkownik ma dostęp do listy subskrybowanych wątków oraz swoich własnych wątków.
+
+### Elementy:
+
+#### 1. **Edycja danych profilu**:
+- **Pseudonim**: Formularz do edycji pseudonimu użytkownika z polem tekstowym i przyciskiem do zapisania.  
+- **Email**: Formularz do zmiany adresu email z polem tekstowym i przyciskiem zapisu.  
+- **Hasło**: Formularz do zmiany hasła z polem na nowe hasło i przyciskiem zapisu.  
+
+#### 2. **Zdjęcie profilowe**:
+- Możliwość załadowania nowego zdjęcia profilowego.  
+- Obsługa podglądu załadowanego obrazu z opcją usunięcia.  
+- Przyciski do przeglądania i przesyłania plików.  
+
+#### 3. **Potwierdzenie zmian**:
+- Panel do wpisania aktualnego hasła w celu potwierdzenia zmian w profilu.  
+
+#### 4. **Wątki użytkownika**:
+- **Subskrybowane wątki**: Zakładka z listą wątków, które użytkownik subskrybuje.  
+- **Moje wątki**: Zakładka z wątkami utworzonymi przez użytkownika.
+
+![Zrzut ekranu 2025-01-21 082653](https://github.com/user-attachments/assets/f25fe886-563a-42f5-b062-5db1448a8c56)
+
+
+# Widok Podglądu Profilu
+
+## Funkcjonalność
+
+Widok umożliwia użytkownikowi podgląd swojego profilu, w tym informacji takich jak pseudonim, email oraz zdjęcie profilowe.
+
+### Elementy:
+
+#### 1. **Informacje o użytkowniku**:
+- **Pseudonim**: Wyświetlany jako etykieta "Nickname" wraz z aktualną wartością przechowywaną w danych użytkownika.  
+- **Email**: Wyświetlany jako etykieta "Email" wraz z aktualnym adresem użytkownika.
+
+#### 2. **Zdjęcie profilowe**:
+- **Załadowane zdjęcie**: Jeśli użytkownik posiada zdjęcie profilowe, jest ono wyświetlane w sekcji.  
+- **Brak zdjęcia**: W przypadku braku zdjęcia, użytkownik zobaczy ikonę symbolizującą brak obrazu oraz komunikat "No Profile Image".
+
+![Zrzut ekranu 2025-01-21 082905](https://github.com/user-attachments/assets/0ec1d625-6000-4149-849b-054e2d7d3bbc)
+
